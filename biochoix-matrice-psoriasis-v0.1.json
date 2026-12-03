@@ -1,0 +1,844 @@
+{
+  "project": "BioChoix",
+  "version": "0.1.0-draft",
+  "date": "2026-12-03",
+  "clinical_use": false,
+  "scope": "Psoriasis en plaques modéré à sévère de l’adulte ; matrice partielle documentaire",
+  "warning": "Prototype non validé, ne pas utiliser pour une décision clinique. Aucune règle implicite ; une donnée inconnue ne vaut pas absence. Aucun classement global. Les liens EPAR sont des points d’accès au RCP ; la relecture exhaustive des versions et des conditions françaises reste à réaliser.",
+  "statuses": {
+    "favorable": "Orientation favorable pour ce seul critère, sous réserve des indications et du contexte",
+    "non_recommande": "Déconseillé selon recommandations ou RCP ; non assimilable à une CI",
+    "contre_indication": "Contre-indication formelle pour ce critère",
+    "pas_amm_associee": "Pas d’AMM européenne pour traiter la comorbidité ; pas une CI pour le psoriasis",
+    "non_evalue": "Règle non évaluée ; ne présume pas de sécurité",
+    "alternative_classe": "Classe proposée comme alternative par les recommandations ; validation individuelle requise"
+  },
+  "sources": {
+    "SFD2025": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 8, comorbidités ; figure 1",
+      "type": "recommandations"
+    },
+    "S3_2025": {
+      "url": "https://doi.org/10.1111/ddg.16001",
+      "section": "3.1-2 et 3.1-6",
+      "type": "recommandations"
+    },
+    "EULAR2023": {
+      "url": "https://doi.org/10.1136/ard-2024-225531",
+      "section": "Recommandations 8 et 9",
+      "type": "recommandations"
+    },
+    "EMA_CROHN_CZP": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cimzia-0",
+      "type": "refus AMM Crohn"
+    },
+    "EMA_ADA": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/humira",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_ETA": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enbrel",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_IFX": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/remicade",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_CZP": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cimzia",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_UST": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stelara",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_SEC": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cosentyx",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_IXE": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/taltz",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_BRO": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kyntheum",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_BIM": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bimzelx",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_GUS": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tremfya",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_RIS": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/skyrizi",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_TIL": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ilumetri",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    }
+  },
+  "drugs": [
+    {
+      "id": "ADA",
+      "dci": "adalimumab",
+      "target": "anti-TNFα"
+    },
+    {
+      "id": "ETA",
+      "dci": "étanercept",
+      "target": "anti-TNFα"
+    },
+    {
+      "id": "IFX",
+      "dci": "infliximab",
+      "target": "anti-TNFα"
+    },
+    {
+      "id": "CZP",
+      "dci": "certolizumab pégol",
+      "target": "anti-TNFα"
+    },
+    {
+      "id": "UST",
+      "dci": "ustékinumab",
+      "target": "anti-IL-12/23 p40"
+    },
+    {
+      "id": "SEC",
+      "dci": "sécukinumab",
+      "target": "anti-IL-17A"
+    },
+    {
+      "id": "IXE",
+      "dci": "ixékizumab",
+      "target": "anti-IL-17A"
+    },
+    {
+      "id": "BRO",
+      "dci": "brodalumab",
+      "target": "anti-IL-17RA"
+    },
+    {
+      "id": "BIM",
+      "dci": "bimékizumab",
+      "target": "anti-IL-17A/F"
+    },
+    {
+      "id": "GUS",
+      "dci": "guselkumab",
+      "target": "anti-IL-23 p19"
+    },
+    {
+      "id": "RIS",
+      "dci": "risankizumab",
+      "target": "anti-IL-23 p19"
+    },
+    {
+      "id": "TIL",
+      "dci": "tildrakizumab",
+      "target": "anti-IL-23 p19"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "crohn_actif_traitement",
+      "label": "Crohn actif nécessitant un traitement systémique concomitant",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ]
+    },
+    {
+      "id": "rch_active_traitement",
+      "label": "RCH active nécessitant un traitement systémique concomitant",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ]
+    },
+    {
+      "id": "crohn_inactif",
+      "label": "Crohn connu, actuellement inactif",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ]
+    },
+    {
+      "id": "nyha_iii_iv",
+      "label": "Insuffisance cardiaque NYHA III–IV",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "ADA",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_ADA"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "ADA",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_ADA"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "ADA",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "ADA",
+      "status": "contre_indication",
+      "basis": "RCP 4.3",
+      "justification": "Insuffisance cardiaque modérée à sévère : contre-indication.",
+      "source_ids": [
+        "SFD2025",
+        "EMA_ADA"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "ETA",
+      "status": "pas_amm_associee",
+      "basis": "AMM et recommandation",
+      "justification": "Non retenu pour traiter simultanément le psoriasis et cette MICI selon le périmètre européen.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_ETA"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "ETA",
+      "status": "pas_amm_associee",
+      "basis": "AMM et recommandation",
+      "justification": "Non retenu pour traiter simultanément le psoriasis et cette MICI selon le périmètre européen.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_ETA"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "ETA",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "ETA",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Éviter la classe anti-TNF dans cette situation selon les recommandations ; RCP étanercept : mise en garde et prudence, pas de CI NYHA III–IV spécifique.",
+      "source_ids": [
+        "SFD2025",
+        "EMA_ETA"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "IFX",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_IFX"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "IFX",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_IFX"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "IFX",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "IFX",
+      "status": "contre_indication",
+      "basis": "RCP 4.3",
+      "justification": "Insuffisance cardiaque modérée à sévère : contre-indication.",
+      "source_ids": [
+        "SFD2025",
+        "EMA_IFX"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "CZP",
+      "status": "pas_amm_associee",
+      "basis": "AMM et recommandation",
+      "justification": "Non retenu pour traiter simultanément le psoriasis et cette MICI selon le périmètre européen.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_CZP",
+        "EMA_CROHN_CZP"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "CZP",
+      "status": "pas_amm_associee",
+      "basis": "AMM et recommandation",
+      "justification": "Non retenu pour traiter simultanément le psoriasis et cette MICI selon le périmètre européen.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_CZP"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "CZP",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "CZP",
+      "status": "contre_indication",
+      "basis": "RCP 4.3",
+      "justification": "Insuffisance cardiaque modérée à sévère : contre-indication.",
+      "source_ids": [
+        "SFD2025",
+        "EMA_CZP"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "UST",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_UST"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "UST",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_UST"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "UST",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "UST",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "SEC",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_SEC"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "SEC",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_SEC"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "SEC",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "MICI connue : les inhibiteurs IL-17 sont déconseillés. Pour le brodalumab, la CI formelle concerne le Crohn actif.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_SEC"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "SEC",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "IXE",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_IXE"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "IXE",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_IXE"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "IXE",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "MICI connue : les inhibiteurs IL-17 sont déconseillés. Pour le brodalumab, la CI formelle concerne le Crohn actif.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_IXE"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "IXE",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "BRO",
+      "status": "contre_indication",
+      "basis": "RCP 4.3",
+      "justification": "Crohn actif : contre-indication du brodalumab.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_BRO"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "BRO",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_BRO"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "BRO",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "MICI connue : les inhibiteurs IL-17 sont déconseillés. Pour le brodalumab, la CI formelle concerne le Crohn actif.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_BRO"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "BRO",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "BIM",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_BIM"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "BIM",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_BIM"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "BIM",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "MICI connue : les inhibiteurs IL-17 sont déconseillés. Pour le brodalumab, la CI formelle concerne le Crohn actif.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_BIM"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "BIM",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "GUS",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_GUS"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "GUS",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_GUS"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "GUS",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "GUS",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "RIS",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_RIS"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "RIS",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_RIS"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "RIS",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "RIS",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "TIL",
+      "status": "pas_amm_associee",
+      "basis": "AMM et recommandation",
+      "justification": "Non retenu pour traiter simultanément le psoriasis et cette MICI selon le périmètre européen.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_TIL"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "TIL",
+      "status": "pas_amm_associee",
+      "basis": "AMM et recommandation",
+      "justification": "Non retenu pour traiter simultanément le psoriasis et cette MICI selon le périmètre européen.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_TIL"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "TIL",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "TIL",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    }
+  ]
+}
