@@ -1,0 +1,4197 @@
+{
+  "project": "BioChoix",
+  "version": "0.2.0-draft",
+  "date": "2026-12-03",
+  "clinical_use": false,
+  "scope": "Psoriasis en plaques modéré à sévère de l’adulte ; matrice partielle documentaire",
+  "warning": "Prototype non validé, ne pas utiliser pour une décision clinique. Aucune règle implicite ; une donnée inconnue ne vaut pas absence. Aucun classement global. Les liens EPAR sont des points d’accès au RCP ; la relecture exhaustive des versions et des conditions françaises reste à réaliser.",
+  "statuses": {
+    "favorable": "Orientation favorable pour ce seul critère, sous réserve des indications et du contexte",
+    "non_recommande": "Déconseillé selon recommandations ou RCP ; non assimilable à une CI",
+    "contre_indication": "Contre-indication formelle pour ce critère",
+    "pas_amm_associee": "Pas d’AMM européenne pour traiter la comorbidité ; pas une CI pour le psoriasis",
+    "non_evalue": "Règle non évaluée ; ne présume pas de sécurité",
+    "alternative_classe": "Classe proposée comme alternative par les recommandations ; validation individuelle requise",
+    "avis_requis": "Avis spécialisé ou vérification préalable nécessaire",
+    "non_prefere": "Pas un choix privilégié pour ce critère ; pas une contre-indication",
+    "information": "Information sans hiérarchisation"
+  },
+  "sources": {
+    "SFD2025": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 8, comorbidités ; figure 1",
+      "type": "recommandations"
+    },
+    "S3_2025": {
+      "url": "https://doi.org/10.1111/ddg.16001",
+      "section": "3.1-2 et 3.1-6",
+      "type": "recommandations"
+    },
+    "EULAR2023": {
+      "url": "https://doi.org/10.1136/ard-2024-225531",
+      "section": "Recommandations 8 et 9",
+      "type": "recommandations"
+    },
+    "EMA_CROHN_CZP": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cimzia-0",
+      "type": "refus AMM Crohn"
+    },
+    "EMA_ADA": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/humira",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_ETA": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enbrel",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_IFX": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/remicade",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_CZP": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cimzia",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_UST": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/stelara",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_SEC": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cosentyx",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_IXE": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/taltz",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_BRO": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kyntheum",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_BIM": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bimzelx",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_GUS": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tremfya",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_RIS": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/skyrizi",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "EMA_TIL": {
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ilumetri",
+      "type": "EPAR et accès au RCP",
+      "section": "4.1 indications ; 4.3 contre-indications ; 4.4 précautions"
+    },
+    "GRPSO_8A": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 8A",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_8I": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 8I",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_8E": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 8E",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_8F": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 8F",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_8G": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 8G",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_8D": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 8D",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_8C": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 8C",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_7A": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 7A",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_12": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 12",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_11A": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 11A",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_11B": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 11B",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_11C": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 11C",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_11D": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 11D",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_10A": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 10A",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_10C": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 10C",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_10B": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 10B",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_10D": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 10D",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_10F": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 10F",
+      "type": "Recommandations GrPSO 2025"
+    },
+    "GRPSO_10E": {
+      "url": "https://doi.org/10.1111/jdv.70263",
+      "section": "Tableau 10E",
+      "type": "Recommandations GrPSO 2025"
+    }
+  },
+  "drugs": [
+    {
+      "id": "ADA",
+      "dci": "adalimumab",
+      "target": "anti-TNFα"
+    },
+    {
+      "id": "ETA",
+      "dci": "étanercept",
+      "target": "anti-TNFα"
+    },
+    {
+      "id": "IFX",
+      "dci": "infliximab",
+      "target": "anti-TNFα"
+    },
+    {
+      "id": "CZP",
+      "dci": "certolizumab pégol",
+      "target": "anti-TNFα"
+    },
+    {
+      "id": "UST",
+      "dci": "ustékinumab",
+      "target": "anti-IL-12/23 p40"
+    },
+    {
+      "id": "SEC",
+      "dci": "sécukinumab",
+      "target": "anti-IL-17A"
+    },
+    {
+      "id": "IXE",
+      "dci": "ixékizumab",
+      "target": "anti-IL-17A"
+    },
+    {
+      "id": "BRO",
+      "dci": "brodalumab",
+      "target": "anti-IL-17RA"
+    },
+    {
+      "id": "BIM",
+      "dci": "bimékizumab",
+      "target": "anti-IL-17A/F"
+    },
+    {
+      "id": "GUS",
+      "dci": "guselkumab",
+      "target": "anti-IL-23 p19"
+    },
+    {
+      "id": "RIS",
+      "dci": "risankizumab",
+      "target": "anti-IL-23 p19"
+    },
+    {
+      "id": "TIL",
+      "dci": "tildrakizumab",
+      "target": "anti-IL-23 p19"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "crohn_actif_traitement",
+      "label": "Crohn actif nécessitant un traitement systémique concomitant",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ]
+    },
+    {
+      "id": "rch_active_traitement",
+      "label": "RCH active nécessitant un traitement systémique concomitant",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ]
+    },
+    {
+      "id": "crohn_inactif",
+      "label": "Crohn connu, actuellement inactif",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ]
+    },
+    {
+      "id": "nyha_iii_iv",
+      "label": "Insuffisance cardiaque NYHA III–IV",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ]
+    },
+    {
+      "id": "cv",
+      "label": "Risque cardiovasculaire élevé",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Évaluation cardiologique ; tenir compte d’une éventuelle insuffisance cardiaque.",
+      "gate": true
+    },
+    {
+      "id": "neuro",
+      "label": "Maladie démyélinisante",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Concertation neurologique indispensable.",
+      "gate": true
+    },
+    {
+      "id": "depression",
+      "label": "Dépression ou antécédent suicidaire",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Surveillance psychique durant le traitement.",
+      "gate": true
+    },
+    {
+      "id": "renal",
+      "label": "Insuffisance rénale chronique",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Préciser le DFG et organiser la collaboration néphrologique selon la gravité.",
+      "gate": true
+    },
+    {
+      "id": "liver",
+      "label": "Cirrhose ou fibrose hépatique avancée (F3–F4)",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Évaluation hépatologique préalable.",
+      "gate": true,
+      "group": "Comorbidités"
+    },
+    {
+      "id": "obesity",
+      "label": "Obésité",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Évaluer le risque métabolique et les modalités posologiques autorisées.",
+      "gate": true
+    },
+    {
+      "id": "diabetes",
+      "label": "Diabète",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Évaluation métabolique ; la ciclosporine est déconseillée.",
+      "gate": true
+    },
+    {
+      "id": "nails",
+      "label": "Psoriasis unguéal constituant l’indication principale du systémique",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "La branche concerne une indication principalement unguéale, pas toute atteinte des ongles.",
+      "gate": true,
+      "group": "Localisations particulières"
+    },
+    {
+      "id": "peripheral",
+      "label": "Rhumatisme périphérique confirmé",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Concertation rhumatologique ; déterminer le phénotype prédominant et la ligne de traitement.",
+      "gate": true
+    },
+    {
+      "id": "axial",
+      "label": "Atteinte axiale confirmée",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Évaluer la prédominance axiale avec le rhumatologue.",
+      "gate": true
+    },
+    {
+      "id": "conception",
+      "label": "Projet de grossesse maternel",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Préconception : revoir le traitement et les délais d’arrêt avec le spécialiste.",
+      "gate": true
+    },
+    {
+      "id": "pregnancy",
+      "label": "Grossesse en cours",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Concertation obstétricale et pédiatrique ; tenir compte du trimestre et des vaccins du nourrisson.",
+      "gate": true
+    },
+    {
+      "id": "lactation",
+      "label": "Allaitement",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Vérifier le RCP et discuter de l’exposition du nourrisson.",
+      "gate": true
+    },
+    {
+      "id": "paternal",
+      "label": "Projet de paternité",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Pas d’arrêt systématique des biothérapies préconisé par le GrPSO.",
+      "gate": true
+    },
+    {
+      "id": "tb",
+      "label": "Tuberculose latente",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Exclure une tuberculose active et organiser la prise en charge de l’infection latente avant initiation.",
+      "gate": true
+    },
+    {
+      "id": "hbv",
+      "label": "Hépatite B",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Préciser statut sérologique, réplication et risque de réactivation ; avis spécialisé.",
+      "gate": true
+    },
+    {
+      "id": "hcv",
+      "label": "Hépatite C",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Avis hépatologique ou infectiologique et évaluation virologique.",
+      "gate": true
+    },
+    {
+      "id": "hiv",
+      "label": "VIH",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Préciser contrôle virologique, traitement antirétroviral et avis infectiologique.",
+      "gate": true
+    },
+    {
+      "id": "transplant",
+      "label": "Transplantation d’organe",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Concertation avec l’équipe de transplantation ; tenir compte des immunosuppresseurs.",
+      "gate": true
+    },
+    {
+      "id": "vaccine",
+      "label": "Vaccin vivant récent ou prévu",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Vérifier le calendrier, le vaccin et les délais spécifiques à la molécule avant toute initiation.",
+      "gate": true
+    },
+    {
+      "id": "surgery",
+      "label": "Chirurgie programmée",
+      "answers": [
+        "oui",
+        "non",
+        "inconnu"
+      ],
+      "summary": "Préciser le geste et le risque infectieux avec le chirurgien.",
+      "gate": true
+    }
+  ],
+  "rules": [
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "ADA",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_ADA"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "ADA",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_ADA"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "ADA",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "ADA",
+      "status": "contre_indication",
+      "basis": "RCP 4.3",
+      "justification": "Insuffisance cardiaque modérée à sévère : contre-indication.",
+      "source_ids": [
+        "SFD2025",
+        "EMA_ADA"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "ETA",
+      "status": "non_recommande",
+      "basis": "AMM et recommandation",
+      "justification": "Étanercept déconseillé par le GrPSO dans les MICI ; absence d’indication digestive européenne.",
+      "source_ids": [
+        "SFD2025",
+        "EMA_ETA"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "ETA",
+      "status": "non_recommande",
+      "basis": "AMM et recommandation",
+      "justification": "Étanercept déconseillé par le GrPSO dans les MICI ; absence d’indication digestive européenne.",
+      "source_ids": [
+        "SFD2025",
+        "EMA_ETA"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "ETA",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Étanercept déconseillé par le GrPSO dans les MICI ; absence d’indication digestive européenne.",
+      "source_ids": [
+        "SFD2025",
+        "EMA_ETA"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "ETA",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Éviter la classe anti-TNF dans cette situation selon les recommandations ; RCP étanercept : mise en garde et prudence, pas de CI NYHA III–IV spécifique.",
+      "source_ids": [
+        "SFD2025",
+        "EMA_ETA"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "IFX",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_IFX"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "IFX",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_IFX"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "IFX",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "IFX",
+      "status": "contre_indication",
+      "basis": "RCP 4.3",
+      "justification": "Insuffisance cardiaque modérée à sévère : contre-indication.",
+      "source_ids": [
+        "SFD2025",
+        "EMA_IFX"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "CZP",
+      "status": "pas_amm_associee",
+      "basis": "AMM et recommandation",
+      "justification": "Non retenu pour traiter simultanément le psoriasis et cette MICI selon le périmètre européen.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_CZP",
+        "EMA_CROHN_CZP"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "CZP",
+      "status": "pas_amm_associee",
+      "basis": "AMM et recommandation",
+      "justification": "Non retenu pour traiter simultanément le psoriasis et cette MICI selon le périmètre européen.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_CZP"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "CZP",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "CZP",
+      "status": "contre_indication",
+      "basis": "RCP 4.3",
+      "justification": "Insuffisance cardiaque modérée à sévère : contre-indication.",
+      "source_ids": [
+        "SFD2025",
+        "EMA_CZP"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "UST",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_UST"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "UST",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_UST"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "UST",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "UST",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "SEC",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_SEC"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "SEC",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_SEC"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "SEC",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "MICI connue : les inhibiteurs IL-17 sont déconseillés. Pour le brodalumab, la CI formelle concerne le Crohn actif.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_SEC"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "SEC",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "IXE",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_IXE"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "IXE",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_IXE"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "IXE",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "MICI connue : les inhibiteurs IL-17 sont déconseillés. Pour le brodalumab, la CI formelle concerne le Crohn actif.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_IXE"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "IXE",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "BRO",
+      "status": "contre_indication",
+      "basis": "RCP 4.3",
+      "justification": "Crohn actif : contre-indication du brodalumab.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_BRO"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "BRO",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_BRO"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "BRO",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "MICI connue : les inhibiteurs IL-17 sont déconseillés. Pour le brodalumab, la CI formelle concerne le Crohn actif.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_BRO"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "BRO",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "BIM",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_BIM"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "BIM",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "Inhibition IL-17 déconseillée dans les MICI.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_BIM"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "BIM",
+      "status": "non_recommande",
+      "basis": "recommandation",
+      "justification": "MICI connue : les inhibiteurs IL-17 sont déconseillés. Pour le brodalumab, la CI formelle concerne le Crohn actif.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_BIM"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "BIM",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "GUS",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_GUS"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "GUS",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_GUS"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "GUS",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "GUS",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "RIS",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_RIS"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "RIS",
+      "status": "favorable",
+      "basis": "recommandation",
+      "justification": "Indications européennes dans les deux maladies, sous conditions propres à chaque indication. Concertation gastro-entérologique ; schéma digestif à vérifier.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_RIS"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "RIS",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "RIS",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_actif_traitement",
+      "drug_id": "TIL",
+      "status": "pas_amm_associee",
+      "basis": "AMM et recommandation",
+      "justification": "Non retenu pour traiter simultanément le psoriasis et cette MICI selon le périmètre européen.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_TIL"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "rch_active_traitement",
+      "drug_id": "TIL",
+      "status": "pas_amm_associee",
+      "basis": "AMM et recommandation",
+      "justification": "Non retenu pour traiter simultanément le psoriasis et cette MICI selon le périmètre européen.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025",
+        "EMA_TIL"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "crohn_inactif",
+      "drug_id": "TIL",
+      "status": "non_evalue",
+      "basis": "recommandation",
+      "justification": "Activité et traitement digestif à préciser ; pas de préférence automatique.",
+      "source_ids": [
+        "SFD2025",
+        "S3_2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nyha_iii_iv",
+      "drug_id": "TIL",
+      "status": "alternative_classe",
+      "basis": "recommandation",
+      "justification": "Les classes anti-IL-12/23, anti-IL-17 et anti-IL-23 sont proposées comme alternatives par le GrPSO ; ne démontre pas la sécurité individuelle.",
+      "source_ids": [
+        "SFD2025"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "cv",
+      "drug_id": "ADA",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Anti-TNF privilégié dans cette branche initiale.",
+      "source_ids": [
+        "GRPSO_8A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "cv",
+      "drug_id": "BIM",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative biologique de deuxième ligne, selon avis d’experts.",
+      "source_ids": [
+        "GRPSO_8A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "cv",
+      "drug_id": "BRO",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative biologique de deuxième ligne, selon avis d’experts.",
+      "source_ids": [
+        "GRPSO_8A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "cv",
+      "drug_id": "CZP",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Anti-TNF privilégié dans cette branche initiale.",
+      "source_ids": [
+        "GRPSO_8A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "cv",
+      "drug_id": "ETA",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Anti-TNF privilégié dans cette branche initiale.",
+      "source_ids": [
+        "GRPSO_8A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "cv",
+      "drug_id": "GUS",
+      "status": "non_evalue",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de recommandation spécifique pour cette classe.",
+      "source_ids": [
+        "GRPSO_8A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "cv",
+      "drug_id": "IFX",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Anti-TNF privilégié dans cette branche initiale.",
+      "source_ids": [
+        "GRPSO_8A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "cv",
+      "drug_id": "IXE",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative biologique de deuxième ligne, selon avis d’experts.",
+      "source_ids": [
+        "GRPSO_8A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "cv",
+      "drug_id": "RIS",
+      "status": "non_evalue",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de recommandation spécifique pour cette classe.",
+      "source_ids": [
+        "GRPSO_8A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "cv",
+      "drug_id": "SEC",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative biologique de deuxième ligne, selon avis d’experts.",
+      "source_ids": [
+        "GRPSO_8A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "cv",
+      "drug_id": "TIL",
+      "status": "non_evalue",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de recommandation spécifique pour cette classe.",
+      "source_ids": [
+        "GRPSO_8A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "cv",
+      "drug_id": "UST",
+      "status": "non_prefere",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Ustékinumab non privilégié dans cette situation.",
+      "source_ids": [
+        "GRPSO_8A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "neuro",
+      "drug_id": "ADA",
+      "status": "non_recommande",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Anti-TNF déconseillé en présence de SEP ou autre maladie démyélinisante.",
+      "source_ids": [
+        "GRPSO_8I"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "neuro",
+      "drug_id": "BIM",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Le tableau ne hiérarchise pas cette classe ; avis neurologique.",
+      "source_ids": [
+        "GRPSO_8I"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "neuro",
+      "drug_id": "BRO",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Le tableau ne hiérarchise pas cette classe ; avis neurologique.",
+      "source_ids": [
+        "GRPSO_8I"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "neuro",
+      "drug_id": "CZP",
+      "status": "non_recommande",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Anti-TNF déconseillé en présence de SEP ou autre maladie démyélinisante.",
+      "source_ids": [
+        "GRPSO_8I"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "neuro",
+      "drug_id": "ETA",
+      "status": "non_recommande",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Anti-TNF déconseillé en présence de SEP ou autre maladie démyélinisante.",
+      "source_ids": [
+        "GRPSO_8I"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "neuro",
+      "drug_id": "GUS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Le tableau ne hiérarchise pas cette classe ; avis neurologique.",
+      "source_ids": [
+        "GRPSO_8I"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "neuro",
+      "drug_id": "IFX",
+      "status": "non_recommande",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Anti-TNF déconseillé en présence de SEP ou autre maladie démyélinisante.",
+      "source_ids": [
+        "GRPSO_8I"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "neuro",
+      "drug_id": "IXE",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Le tableau ne hiérarchise pas cette classe ; avis neurologique.",
+      "source_ids": [
+        "GRPSO_8I"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "neuro",
+      "drug_id": "RIS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Le tableau ne hiérarchise pas cette classe ; avis neurologique.",
+      "source_ids": [
+        "GRPSO_8I"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "neuro",
+      "drug_id": "SEC",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Le tableau ne hiérarchise pas cette classe ; avis neurologique.",
+      "source_ids": [
+        "GRPSO_8I"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "neuro",
+      "drug_id": "TIL",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Le tableau ne hiérarchise pas cette classe ; avis neurologique.",
+      "source_ids": [
+        "GRPSO_8I"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "neuro",
+      "drug_id": "UST",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Le tableau ne hiérarchise pas cette classe ; avis neurologique.",
+      "source_ids": [
+        "GRPSO_8I"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "depression",
+      "drug_id": "ADA",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence spécifique ; surveillance des symptômes psychiques.",
+      "source_ids": [
+        "GRPSO_8E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "depression",
+      "drug_id": "BIM",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence spécifique ; surveillance des symptômes psychiques.",
+      "source_ids": [
+        "GRPSO_8E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "depression",
+      "drug_id": "BRO",
+      "status": "non_recommande",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Brodalumab déconseillé avec ces antécédents.",
+      "source_ids": [
+        "GRPSO_8E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "depression",
+      "drug_id": "CZP",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence spécifique ; surveillance des symptômes psychiques.",
+      "source_ids": [
+        "GRPSO_8E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "depression",
+      "drug_id": "ETA",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence spécifique ; surveillance des symptômes psychiques.",
+      "source_ids": [
+        "GRPSO_8E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "depression",
+      "drug_id": "GUS",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence spécifique ; surveillance des symptômes psychiques.",
+      "source_ids": [
+        "GRPSO_8E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "depression",
+      "drug_id": "IFX",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence spécifique ; surveillance des symptômes psychiques.",
+      "source_ids": [
+        "GRPSO_8E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "depression",
+      "drug_id": "IXE",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence spécifique ; surveillance des symptômes psychiques.",
+      "source_ids": [
+        "GRPSO_8E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "depression",
+      "drug_id": "RIS",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence spécifique ; surveillance des symptômes psychiques.",
+      "source_ids": [
+        "GRPSO_8E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "depression",
+      "drug_id": "SEC",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence spécifique ; surveillance des symptômes psychiques.",
+      "source_ids": [
+        "GRPSO_8E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "depression",
+      "drug_id": "TIL",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence spécifique ; surveillance des symptômes psychiques.",
+      "source_ids": [
+        "GRPSO_8E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "depression",
+      "drug_id": "UST",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence spécifique ; surveillance des symptômes psychiques.",
+      "source_ids": [
+        "GRPSO_8E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "renal",
+      "drug_id": "ADA",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies font partie des options proposées à tous les stades ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_8F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "renal",
+      "drug_id": "BIM",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies font partie des options proposées à tous les stades ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_8F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "renal",
+      "drug_id": "BRO",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies font partie des options proposées à tous les stades ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_8F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "renal",
+      "drug_id": "CZP",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies font partie des options proposées à tous les stades ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_8F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "renal",
+      "drug_id": "ETA",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies font partie des options proposées à tous les stades ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_8F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "renal",
+      "drug_id": "GUS",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies font partie des options proposées à tous les stades ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_8F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "renal",
+      "drug_id": "IFX",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies font partie des options proposées à tous les stades ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_8F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "renal",
+      "drug_id": "IXE",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies font partie des options proposées à tous les stades ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_8F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "renal",
+      "drug_id": "RIS",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies font partie des options proposées à tous les stades ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_8F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "renal",
+      "drug_id": "SEC",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies font partie des options proposées à tous les stades ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_8F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "renal",
+      "drug_id": "TIL",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies font partie des options proposées à tous les stades ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_8F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "renal",
+      "drug_id": "UST",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies font partie des options proposées à tous les stades ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_8F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "liver",
+      "drug_id": "ADA",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Biothérapie envisageable dans cette branche, après évaluation spécialisée.",
+      "source_ids": [
+        "GRPSO_8G"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "liver",
+      "drug_id": "BIM",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Biothérapie envisageable dans cette branche, après évaluation spécialisée.",
+      "source_ids": [
+        "GRPSO_8G"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "liver",
+      "drug_id": "BRO",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Biothérapie envisageable dans cette branche, après évaluation spécialisée.",
+      "source_ids": [
+        "GRPSO_8G"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "liver",
+      "drug_id": "CZP",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Biothérapie envisageable dans cette branche, après évaluation spécialisée.",
+      "source_ids": [
+        "GRPSO_8G"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "liver",
+      "drug_id": "ETA",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Biothérapie envisageable dans cette branche, après évaluation spécialisée.",
+      "source_ids": [
+        "GRPSO_8G"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "liver",
+      "drug_id": "GUS",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Biothérapie envisageable dans cette branche, après évaluation spécialisée.",
+      "source_ids": [
+        "GRPSO_8G"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "liver",
+      "drug_id": "IFX",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Biothérapie envisageable dans cette branche, après évaluation spécialisée.",
+      "source_ids": [
+        "GRPSO_8G"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "liver",
+      "drug_id": "IXE",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Biothérapie envisageable dans cette branche, après évaluation spécialisée.",
+      "source_ids": [
+        "GRPSO_8G"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "liver",
+      "drug_id": "RIS",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Biothérapie envisageable dans cette branche, après évaluation spécialisée.",
+      "source_ids": [
+        "GRPSO_8G"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "liver",
+      "drug_id": "SEC",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Biothérapie envisageable dans cette branche, après évaluation spécialisée.",
+      "source_ids": [
+        "GRPSO_8G"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "liver",
+      "drug_id": "TIL",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Biothérapie envisageable dans cette branche, après évaluation spécialisée.",
+      "source_ids": [
+        "GRPSO_8G"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "liver",
+      "drug_id": "UST",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Biothérapie envisageable dans cette branche, après évaluation spécialisée.",
+      "source_ids": [
+        "GRPSO_8G"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "obesity",
+      "drug_id": "ADA",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Surveillance pondérale sous anti-TNF.",
+      "source_ids": [
+        "GRPSO_8D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "obesity",
+      "drug_id": "BIM",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de classement individuel établi par ce tableau ; vérifier la posologie du RCP.",
+      "source_ids": [
+        "GRPSO_8D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "obesity",
+      "drug_id": "BRO",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de classement individuel établi par ce tableau ; vérifier la posologie du RCP.",
+      "source_ids": [
+        "GRPSO_8D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "obesity",
+      "drug_id": "CZP",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Surveillance pondérale sous anti-TNF.",
+      "source_ids": [
+        "GRPSO_8D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "obesity",
+      "drug_id": "ETA",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Surveillance pondérale sous anti-TNF.",
+      "source_ids": [
+        "GRPSO_8D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "obesity",
+      "drug_id": "GUS",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de classement individuel établi par ce tableau ; vérifier la posologie du RCP.",
+      "source_ids": [
+        "GRPSO_8D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "obesity",
+      "drug_id": "IFX",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Surveillance pondérale sous anti-TNF.",
+      "source_ids": [
+        "GRPSO_8D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "obesity",
+      "drug_id": "IXE",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de classement individuel établi par ce tableau ; vérifier la posologie du RCP.",
+      "source_ids": [
+        "GRPSO_8D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "obesity",
+      "drug_id": "RIS",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de classement individuel établi par ce tableau ; vérifier la posologie du RCP.",
+      "source_ids": [
+        "GRPSO_8D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "obesity",
+      "drug_id": "SEC",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de classement individuel établi par ce tableau ; vérifier la posologie du RCP.",
+      "source_ids": [
+        "GRPSO_8D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "obesity",
+      "drug_id": "TIL",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de classement individuel établi par ce tableau ; vérifier la posologie du RCP.",
+      "source_ids": [
+        "GRPSO_8D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "obesity",
+      "drug_id": "UST",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de classement individuel établi par ce tableau ; vérifier la posologie du RCP.",
+      "source_ids": [
+        "GRPSO_8D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "diabetes",
+      "drug_id": "ADA",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence entre biothérapies dans cette section.",
+      "source_ids": [
+        "GRPSO_8C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "diabetes",
+      "drug_id": "BIM",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence entre biothérapies dans cette section.",
+      "source_ids": [
+        "GRPSO_8C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "diabetes",
+      "drug_id": "BRO",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence entre biothérapies dans cette section.",
+      "source_ids": [
+        "GRPSO_8C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "diabetes",
+      "drug_id": "CZP",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence entre biothérapies dans cette section.",
+      "source_ids": [
+        "GRPSO_8C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "diabetes",
+      "drug_id": "ETA",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence entre biothérapies dans cette section.",
+      "source_ids": [
+        "GRPSO_8C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "diabetes",
+      "drug_id": "GUS",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence entre biothérapies dans cette section.",
+      "source_ids": [
+        "GRPSO_8C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "diabetes",
+      "drug_id": "IFX",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence entre biothérapies dans cette section.",
+      "source_ids": [
+        "GRPSO_8C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "diabetes",
+      "drug_id": "IXE",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence entre biothérapies dans cette section.",
+      "source_ids": [
+        "GRPSO_8C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "diabetes",
+      "drug_id": "RIS",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence entre biothérapies dans cette section.",
+      "source_ids": [
+        "GRPSO_8C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "diabetes",
+      "drug_id": "SEC",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence entre biothérapies dans cette section.",
+      "source_ids": [
+        "GRPSO_8C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "diabetes",
+      "drug_id": "TIL",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence entre biothérapies dans cette section.",
+      "source_ids": [
+        "GRPSO_8C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "diabetes",
+      "drug_id": "UST",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de préférence entre biothérapies dans cette section.",
+      "source_ids": [
+        "GRPSO_8C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nails",
+      "drug_id": "ADA",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative de deuxième ligne dans cette branche.",
+      "source_ids": [
+        "GRPSO_7A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nails",
+      "drug_id": "BIM",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Anti-IL-17 privilégié parmi les biothérapies.",
+      "source_ids": [
+        "GRPSO_7A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nails",
+      "drug_id": "BRO",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Anti-IL-17 privilégié parmi les biothérapies.",
+      "source_ids": [
+        "GRPSO_7A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nails",
+      "drug_id": "CZP",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative de deuxième ligne dans cette branche.",
+      "source_ids": [
+        "GRPSO_7A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nails",
+      "drug_id": "ETA",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative de deuxième ligne dans cette branche.",
+      "source_ids": [
+        "GRPSO_7A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nails",
+      "drug_id": "GUS",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative de deuxième ligne dans cette branche.",
+      "source_ids": [
+        "GRPSO_7A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nails",
+      "drug_id": "IFX",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative de deuxième ligne dans cette branche.",
+      "source_ids": [
+        "GRPSO_7A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nails",
+      "drug_id": "IXE",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Anti-IL-17 privilégié parmi les biothérapies.",
+      "source_ids": [
+        "GRPSO_7A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nails",
+      "drug_id": "RIS",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative de deuxième ligne dans cette branche.",
+      "source_ids": [
+        "GRPSO_7A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nails",
+      "drug_id": "SEC",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Anti-IL-17 privilégié parmi les biothérapies.",
+      "source_ids": [
+        "GRPSO_7A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nails",
+      "drug_id": "TIL",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative de deuxième ligne dans cette branche.",
+      "source_ids": [
+        "GRPSO_7A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "nails",
+      "drug_id": "UST",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative de deuxième ligne dans cette branche.",
+      "source_ids": [
+        "GRPSO_7A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "peripheral",
+      "drug_id": "ADA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Adalimumab ou ustékinumab cités parmi les options initiales non axiales ; indication et contexte à vérifier.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "peripheral",
+      "drug_id": "BIM",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies sont discutées après échec initial ; vérifier l’indication articulaire propre à la molécule.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "peripheral",
+      "drug_id": "BRO",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies sont discutées après échec initial ; vérifier l’indication articulaire propre à la molécule.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "peripheral",
+      "drug_id": "CZP",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies sont discutées après échec initial ; vérifier l’indication articulaire propre à la molécule.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "peripheral",
+      "drug_id": "ETA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies sont discutées après échec initial ; vérifier l’indication articulaire propre à la molécule.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "peripheral",
+      "drug_id": "GUS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies sont discutées après échec initial ; vérifier l’indication articulaire propre à la molécule.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "peripheral",
+      "drug_id": "IFX",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies sont discutées après échec initial ; vérifier l’indication articulaire propre à la molécule.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "peripheral",
+      "drug_id": "IXE",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies sont discutées après échec initial ; vérifier l’indication articulaire propre à la molécule.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "peripheral",
+      "drug_id": "RIS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies sont discutées après échec initial ; vérifier l’indication articulaire propre à la molécule.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "peripheral",
+      "drug_id": "SEC",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies sont discutées après échec initial ; vérifier l’indication articulaire propre à la molécule.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "peripheral",
+      "drug_id": "TIL",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Les biothérapies sont discutées après échec initial ; vérifier l’indication articulaire propre à la molécule.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "peripheral",
+      "drug_id": "UST",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Adalimumab ou ustékinumab cités parmi les options initiales non axiales ; indication et contexte à vérifier.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "axial",
+      "drug_id": "ADA",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Adalimumab cité en première ligne dans la branche axiale prédominante.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "axial",
+      "drug_id": "BIM",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe citée après échec initial dans la branche axiale prédominante ; vérifier AMM propre.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "axial",
+      "drug_id": "BRO",
+      "status": "non_evalue",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Vérifier indication et preuves pour la molécule ; pas de déduction de classe.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "axial",
+      "drug_id": "CZP",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe citée après échec initial dans la branche axiale prédominante ; vérifier AMM propre.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "axial",
+      "drug_id": "ETA",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe citée après échec initial dans la branche axiale prédominante ; vérifier AMM propre.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "axial",
+      "drug_id": "GUS",
+      "status": "non_prefere",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Non retenu dans la branche axiale prédominante après échec initial.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "axial",
+      "drug_id": "IFX",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe citée après échec initial dans la branche axiale prédominante ; vérifier AMM propre.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "axial",
+      "drug_id": "IXE",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe citée après échec initial dans la branche axiale prédominante ; vérifier AMM propre.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "axial",
+      "drug_id": "RIS",
+      "status": "non_prefere",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Non retenu dans la branche axiale prédominante après échec initial.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "axial",
+      "drug_id": "SEC",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe citée après échec initial dans la branche axiale prédominante ; vérifier AMM propre.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "axial",
+      "drug_id": "TIL",
+      "status": "non_prefere",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Non retenu dans la branche axiale prédominante après échec initial.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "axial",
+      "drug_id": "UST",
+      "status": "non_prefere",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Non retenu dans la branche axiale prédominante après échec initial.",
+      "source_ids": [
+        "GRPSO_12"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "conception",
+      "drug_id": "ADA",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative mentionnée par le GrPSO ; vérifier le RCP et le calendrier.",
+      "source_ids": [
+        "GRPSO_11A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "conception",
+      "drug_id": "BIM",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas une option privilégiée dans cette branche ; données et modalités à vérifier.",
+      "source_ids": [
+        "GRPSO_11A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "conception",
+      "drug_id": "BRO",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas une option privilégiée dans cette branche ; données et modalités à vérifier.",
+      "source_ids": [
+        "GRPSO_11A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "conception",
+      "drug_id": "CZP",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Certolizumab pégol cité en premier choix biologique.",
+      "source_ids": [
+        "GRPSO_11A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "conception",
+      "drug_id": "ETA",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative mentionnée par le GrPSO ; vérifier le RCP et le calendrier.",
+      "source_ids": [
+        "GRPSO_11A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "conception",
+      "drug_id": "GUS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas une option privilégiée dans cette branche ; données et modalités à vérifier.",
+      "source_ids": [
+        "GRPSO_11A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "conception",
+      "drug_id": "IFX",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative mentionnée par le GrPSO ; vérifier le RCP et le calendrier.",
+      "source_ids": [
+        "GRPSO_11A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "conception",
+      "drug_id": "IXE",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas une option privilégiée dans cette branche ; données et modalités à vérifier.",
+      "source_ids": [
+        "GRPSO_11A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "conception",
+      "drug_id": "RIS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas une option privilégiée dans cette branche ; données et modalités à vérifier.",
+      "source_ids": [
+        "GRPSO_11A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "conception",
+      "drug_id": "SEC",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative mentionnée par le GrPSO ; vérifier le RCP et le calendrier.",
+      "source_ids": [
+        "GRPSO_11A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "conception",
+      "drug_id": "TIL",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas une option privilégiée dans cette branche ; données et modalités à vérifier.",
+      "source_ids": [
+        "GRPSO_11A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "conception",
+      "drug_id": "UST",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative mentionnée par le GrPSO ; vérifier le RCP et le calendrier.",
+      "source_ids": [
+        "GRPSO_11A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "pregnancy",
+      "drug_id": "ADA",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative mentionnée par le GrPSO ; vérifier le RCP et le calendrier.",
+      "source_ids": [
+        "GRPSO_11B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "pregnancy",
+      "drug_id": "BIM",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas une option privilégiée dans cette branche ; données et modalités à vérifier.",
+      "source_ids": [
+        "GRPSO_11B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "pregnancy",
+      "drug_id": "BRO",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas une option privilégiée dans cette branche ; données et modalités à vérifier.",
+      "source_ids": [
+        "GRPSO_11B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "pregnancy",
+      "drug_id": "CZP",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Certolizumab pégol cité en premier choix biologique.",
+      "source_ids": [
+        "GRPSO_11B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "pregnancy",
+      "drug_id": "ETA",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative mentionnée par le GrPSO ; vérifier le RCP et le calendrier.",
+      "source_ids": [
+        "GRPSO_11B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "pregnancy",
+      "drug_id": "GUS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas une option privilégiée dans cette branche ; données et modalités à vérifier.",
+      "source_ids": [
+        "GRPSO_11B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "pregnancy",
+      "drug_id": "IFX",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative mentionnée par le GrPSO ; vérifier le RCP et le calendrier.",
+      "source_ids": [
+        "GRPSO_11B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "pregnancy",
+      "drug_id": "IXE",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas une option privilégiée dans cette branche ; données et modalités à vérifier.",
+      "source_ids": [
+        "GRPSO_11B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "pregnancy",
+      "drug_id": "RIS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas une option privilégiée dans cette branche ; données et modalités à vérifier.",
+      "source_ids": [
+        "GRPSO_11B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "pregnancy",
+      "drug_id": "SEC",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative mentionnée par le GrPSO ; vérifier le RCP et le calendrier.",
+      "source_ids": [
+        "GRPSO_11B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "pregnancy",
+      "drug_id": "TIL",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas une option privilégiée dans cette branche ; données et modalités à vérifier.",
+      "source_ids": [
+        "GRPSO_11B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "pregnancy",
+      "drug_id": "UST",
+      "status": "alternative_classe",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Alternative mentionnée par le GrPSO ; vérifier le RCP et le calendrier.",
+      "source_ids": [
+        "GRPSO_11B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "lactation",
+      "drug_id": "ADA",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Molécule citée dans les options pendant l’allaitement.",
+      "source_ids": [
+        "GRPSO_11C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "lactation",
+      "drug_id": "BIM",
+      "status": "non_evalue",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Données cliniques insuffisantes pour une recommandation du GrPSO.",
+      "source_ids": [
+        "GRPSO_11C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "lactation",
+      "drug_id": "BRO",
+      "status": "non_evalue",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Données cliniques insuffisantes pour une recommandation du GrPSO.",
+      "source_ids": [
+        "GRPSO_11C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "lactation",
+      "drug_id": "CZP",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Molécule citée dans les options pendant l’allaitement.",
+      "source_ids": [
+        "GRPSO_11C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "lactation",
+      "drug_id": "ETA",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Molécule citée dans les options pendant l’allaitement.",
+      "source_ids": [
+        "GRPSO_11C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "lactation",
+      "drug_id": "GUS",
+      "status": "non_evalue",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Données cliniques insuffisantes pour une recommandation du GrPSO.",
+      "source_ids": [
+        "GRPSO_11C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "lactation",
+      "drug_id": "IFX",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Molécule citée dans les options pendant l’allaitement.",
+      "source_ids": [
+        "GRPSO_11C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "lactation",
+      "drug_id": "IXE",
+      "status": "non_evalue",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Données cliniques insuffisantes pour une recommandation du GrPSO.",
+      "source_ids": [
+        "GRPSO_11C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "lactation",
+      "drug_id": "RIS",
+      "status": "non_evalue",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Données cliniques insuffisantes pour une recommandation du GrPSO.",
+      "source_ids": [
+        "GRPSO_11C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "lactation",
+      "drug_id": "SEC",
+      "status": "non_evalue",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Données cliniques insuffisantes pour une recommandation du GrPSO.",
+      "source_ids": [
+        "GRPSO_11C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "lactation",
+      "drug_id": "TIL",
+      "status": "non_evalue",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Données cliniques insuffisantes pour une recommandation du GrPSO.",
+      "source_ids": [
+        "GRPSO_11C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "lactation",
+      "drug_id": "UST",
+      "status": "favorable",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Molécule citée dans les options pendant l’allaitement.",
+      "source_ids": [
+        "GRPSO_11C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "paternal",
+      "drug_id": "ADA",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "La poursuite des biothérapies est suggérée ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_11D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "paternal",
+      "drug_id": "BIM",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "La poursuite des biothérapies est suggérée ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_11D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "paternal",
+      "drug_id": "BRO",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "La poursuite des biothérapies est suggérée ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_11D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "paternal",
+      "drug_id": "CZP",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "La poursuite des biothérapies est suggérée ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_11D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "paternal",
+      "drug_id": "ETA",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "La poursuite des biothérapies est suggérée ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_11D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "paternal",
+      "drug_id": "GUS",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "La poursuite des biothérapies est suggérée ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_11D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "paternal",
+      "drug_id": "IFX",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "La poursuite des biothérapies est suggérée ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_11D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "paternal",
+      "drug_id": "IXE",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "La poursuite des biothérapies est suggérée ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_11D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "paternal",
+      "drug_id": "RIS",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "La poursuite des biothérapies est suggérée ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_11D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "paternal",
+      "drug_id": "SEC",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "La poursuite des biothérapies est suggérée ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_11D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "paternal",
+      "drug_id": "TIL",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "La poursuite des biothérapies est suggérée ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_11D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "paternal",
+      "drug_id": "UST",
+      "status": "information",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "La poursuite des biothérapies est suggérée ; vérifier le RCP.",
+      "source_ids": [
+        "GRPSO_11D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "tb",
+      "drug_id": "ADA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Risque de réactivation à considérer ; anti-TNF déconseillé si traitement préventif contre-indiqué ou exposition élevée.",
+      "source_ids": [
+        "GRPSO_10A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "tb",
+      "drug_id": "BIM",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Option évoquée si traitement de la tuberculose latente contre-indiqué ; décision spécialisée.",
+      "source_ids": [
+        "GRPSO_10A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "tb",
+      "drug_id": "BRO",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Option évoquée si traitement de la tuberculose latente contre-indiqué ; décision spécialisée.",
+      "source_ids": [
+        "GRPSO_10A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "tb",
+      "drug_id": "CZP",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Risque de réactivation à considérer ; anti-TNF déconseillé si traitement préventif contre-indiqué ou exposition élevée.",
+      "source_ids": [
+        "GRPSO_10A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "tb",
+      "drug_id": "ETA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Risque de réactivation à considérer ; anti-TNF déconseillé si traitement préventif contre-indiqué ou exposition élevée.",
+      "source_ids": [
+        "GRPSO_10A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "tb",
+      "drug_id": "GUS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Option évoquée si traitement de la tuberculose latente contre-indiqué ; décision spécialisée.",
+      "source_ids": [
+        "GRPSO_10A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "tb",
+      "drug_id": "IFX",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Risque de réactivation à considérer ; anti-TNF déconseillé si traitement préventif contre-indiqué ou exposition élevée.",
+      "source_ids": [
+        "GRPSO_10A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "tb",
+      "drug_id": "IXE",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Option évoquée si traitement de la tuberculose latente contre-indiqué ; décision spécialisée.",
+      "source_ids": [
+        "GRPSO_10A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "tb",
+      "drug_id": "RIS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Option évoquée si traitement de la tuberculose latente contre-indiqué ; décision spécialisée.",
+      "source_ids": [
+        "GRPSO_10A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "tb",
+      "drug_id": "SEC",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Option évoquée si traitement de la tuberculose latente contre-indiqué ; décision spécialisée.",
+      "source_ids": [
+        "GRPSO_10A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "tb",
+      "drug_id": "TIL",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Option évoquée si traitement de la tuberculose latente contre-indiqué ; décision spécialisée.",
+      "source_ids": [
+        "GRPSO_10A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "tb",
+      "drug_id": "UST",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de recommandation dans la situation où le traitement préventif est contre-indiqué.",
+      "source_ids": [
+        "GRPSO_10A"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hbv",
+      "drug_id": "ADA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Évaluation du risque de réactivation et prophylaxie ou surveillance selon avis spécialisé.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hbv",
+      "drug_id": "BIM",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe préférée par avis d’experts en cas de risque de réactivation, après évaluation.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hbv",
+      "drug_id": "BRO",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe préférée par avis d’experts en cas de risque de réactivation, après évaluation.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hbv",
+      "drug_id": "CZP",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Évaluation du risque de réactivation et prophylaxie ou surveillance selon avis spécialisé.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hbv",
+      "drug_id": "ETA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Évaluation du risque de réactivation et prophylaxie ou surveillance selon avis spécialisé.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hbv",
+      "drug_id": "GUS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe préférée par avis d’experts en cas de risque de réactivation, après évaluation.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hbv",
+      "drug_id": "IFX",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Évaluation du risque de réactivation et prophylaxie ou surveillance selon avis spécialisé.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hbv",
+      "drug_id": "IXE",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe préférée par avis d’experts en cas de risque de réactivation, après évaluation.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hbv",
+      "drug_id": "RIS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe préférée par avis d’experts en cas de risque de réactivation, après évaluation.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hbv",
+      "drug_id": "SEC",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe préférée par avis d’experts en cas de risque de réactivation, après évaluation.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hbv",
+      "drug_id": "TIL",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe préférée par avis d’experts en cas de risque de réactivation, après évaluation.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hbv",
+      "drug_id": "UST",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe préférée par avis d’experts en cas de risque de réactivation, après évaluation.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hcv",
+      "drug_id": "ADA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de hiérarchisation individuelle sans évaluation de l’hépatite.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hcv",
+      "drug_id": "BIM",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de hiérarchisation individuelle sans évaluation de l’hépatite.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hcv",
+      "drug_id": "BRO",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de hiérarchisation individuelle sans évaluation de l’hépatite.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hcv",
+      "drug_id": "CZP",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de hiérarchisation individuelle sans évaluation de l’hépatite.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hcv",
+      "drug_id": "ETA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de hiérarchisation individuelle sans évaluation de l’hépatite.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hcv",
+      "drug_id": "GUS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de hiérarchisation individuelle sans évaluation de l’hépatite.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hcv",
+      "drug_id": "IFX",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de hiérarchisation individuelle sans évaluation de l’hépatite.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hcv",
+      "drug_id": "IXE",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de hiérarchisation individuelle sans évaluation de l’hépatite.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hcv",
+      "drug_id": "RIS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de hiérarchisation individuelle sans évaluation de l’hépatite.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hcv",
+      "drug_id": "SEC",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de hiérarchisation individuelle sans évaluation de l’hépatite.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hcv",
+      "drug_id": "TIL",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de hiérarchisation individuelle sans évaluation de l’hépatite.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hcv",
+      "drug_id": "UST",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Pas de hiérarchisation individuelle sans évaluation de l’hépatite.",
+      "source_ids": [
+        "GRPSO_10C"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hiv",
+      "drug_id": "ADA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Parcours général envisageable si VIH contrôlé, avec le spécialiste ; sinon discussion multidisciplinaire.",
+      "source_ids": [
+        "GRPSO_10B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hiv",
+      "drug_id": "BIM",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Parcours général envisageable si VIH contrôlé, avec le spécialiste ; sinon discussion multidisciplinaire.",
+      "source_ids": [
+        "GRPSO_10B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hiv",
+      "drug_id": "BRO",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Parcours général envisageable si VIH contrôlé, avec le spécialiste ; sinon discussion multidisciplinaire.",
+      "source_ids": [
+        "GRPSO_10B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hiv",
+      "drug_id": "CZP",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Parcours général envisageable si VIH contrôlé, avec le spécialiste ; sinon discussion multidisciplinaire.",
+      "source_ids": [
+        "GRPSO_10B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hiv",
+      "drug_id": "ETA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Parcours général envisageable si VIH contrôlé, avec le spécialiste ; sinon discussion multidisciplinaire.",
+      "source_ids": [
+        "GRPSO_10B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hiv",
+      "drug_id": "GUS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Parcours général envisageable si VIH contrôlé, avec le spécialiste ; sinon discussion multidisciplinaire.",
+      "source_ids": [
+        "GRPSO_10B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hiv",
+      "drug_id": "IFX",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Parcours général envisageable si VIH contrôlé, avec le spécialiste ; sinon discussion multidisciplinaire.",
+      "source_ids": [
+        "GRPSO_10B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hiv",
+      "drug_id": "IXE",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Parcours général envisageable si VIH contrôlé, avec le spécialiste ; sinon discussion multidisciplinaire.",
+      "source_ids": [
+        "GRPSO_10B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hiv",
+      "drug_id": "RIS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Parcours général envisageable si VIH contrôlé, avec le spécialiste ; sinon discussion multidisciplinaire.",
+      "source_ids": [
+        "GRPSO_10B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hiv",
+      "drug_id": "SEC",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Parcours général envisageable si VIH contrôlé, avec le spécialiste ; sinon discussion multidisciplinaire.",
+      "source_ids": [
+        "GRPSO_10B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hiv",
+      "drug_id": "TIL",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Parcours général envisageable si VIH contrôlé, avec le spécialiste ; sinon discussion multidisciplinaire.",
+      "source_ids": [
+        "GRPSO_10B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "hiv",
+      "drug_id": "UST",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Parcours général envisageable si VIH contrôlé, avec le spécialiste ; sinon discussion multidisciplinaire.",
+      "source_ids": [
+        "GRPSO_10B"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "transplant",
+      "drug_id": "ADA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Évaluation individualisée du risque infectieux et des interactions.",
+      "source_ids": [
+        "GRPSO_10D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "transplant",
+      "drug_id": "BIM",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe ou molécule citée parmi les possibilités par avis d’experts, après concertation.",
+      "source_ids": [
+        "GRPSO_10D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "transplant",
+      "drug_id": "BRO",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe ou molécule citée parmi les possibilités par avis d’experts, après concertation.",
+      "source_ids": [
+        "GRPSO_10D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "transplant",
+      "drug_id": "CZP",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Évaluation individualisée du risque infectieux et des interactions.",
+      "source_ids": [
+        "GRPSO_10D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "transplant",
+      "drug_id": "ETA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe ou molécule citée parmi les possibilités par avis d’experts, après concertation.",
+      "source_ids": [
+        "GRPSO_10D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "transplant",
+      "drug_id": "GUS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe ou molécule citée parmi les possibilités par avis d’experts, après concertation.",
+      "source_ids": [
+        "GRPSO_10D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "transplant",
+      "drug_id": "IFX",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Évaluation individualisée du risque infectieux et des interactions.",
+      "source_ids": [
+        "GRPSO_10D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "transplant",
+      "drug_id": "IXE",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe ou molécule citée parmi les possibilités par avis d’experts, après concertation.",
+      "source_ids": [
+        "GRPSO_10D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "transplant",
+      "drug_id": "RIS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe ou molécule citée parmi les possibilités par avis d’experts, après concertation.",
+      "source_ids": [
+        "GRPSO_10D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "transplant",
+      "drug_id": "SEC",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe ou molécule citée parmi les possibilités par avis d’experts, après concertation.",
+      "source_ids": [
+        "GRPSO_10D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "transplant",
+      "drug_id": "TIL",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe ou molécule citée parmi les possibilités par avis d’experts, après concertation.",
+      "source_ids": [
+        "GRPSO_10D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "transplant",
+      "drug_id": "UST",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Classe ou molécule citée parmi les possibilités par avis d’experts, après concertation.",
+      "source_ids": [
+        "GRPSO_10D"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "vaccine",
+      "drug_id": "ADA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Vaccination vivante : vérifier les précautions du RCP et le délai adapté.",
+      "source_ids": [
+        "GRPSO_10F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "vaccine",
+      "drug_id": "BIM",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Vaccination vivante : vérifier les précautions du RCP et le délai adapté.",
+      "source_ids": [
+        "GRPSO_10F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "vaccine",
+      "drug_id": "BRO",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Vaccination vivante : vérifier les précautions du RCP et le délai adapté.",
+      "source_ids": [
+        "GRPSO_10F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "vaccine",
+      "drug_id": "CZP",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Vaccination vivante : vérifier les précautions du RCP et le délai adapté.",
+      "source_ids": [
+        "GRPSO_10F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "vaccine",
+      "drug_id": "ETA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Vaccination vivante : vérifier les précautions du RCP et le délai adapté.",
+      "source_ids": [
+        "GRPSO_10F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "vaccine",
+      "drug_id": "GUS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Vaccination vivante : vérifier les précautions du RCP et le délai adapté.",
+      "source_ids": [
+        "GRPSO_10F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "vaccine",
+      "drug_id": "IFX",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Vaccination vivante : vérifier les précautions du RCP et le délai adapté.",
+      "source_ids": [
+        "GRPSO_10F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "vaccine",
+      "drug_id": "IXE",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Vaccination vivante : vérifier les précautions du RCP et le délai adapté.",
+      "source_ids": [
+        "GRPSO_10F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "vaccine",
+      "drug_id": "RIS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Vaccination vivante : vérifier les précautions du RCP et le délai adapté.",
+      "source_ids": [
+        "GRPSO_10F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "vaccine",
+      "drug_id": "SEC",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Vaccination vivante : vérifier les précautions du RCP et le délai adapté.",
+      "source_ids": [
+        "GRPSO_10F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "vaccine",
+      "drug_id": "TIL",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Vaccination vivante : vérifier les précautions du RCP et le délai adapté.",
+      "source_ids": [
+        "GRPSO_10F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "vaccine",
+      "drug_id": "UST",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Vaccination vivante : vérifier les précautions du RCP et le délai adapté.",
+      "source_ids": [
+        "GRPSO_10F"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "surgery",
+      "drug_id": "ADA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "En particulier, discuter une interruption pour arthroplastie totale de hanche ou genou.",
+      "source_ids": [
+        "GRPSO_10E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "surgery",
+      "drug_id": "BIM",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Poursuite parfois possible selon risque opératoire ; décision individualisée.",
+      "source_ids": [
+        "GRPSO_10E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "surgery",
+      "drug_id": "BRO",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Poursuite parfois possible selon risque opératoire ; décision individualisée.",
+      "source_ids": [
+        "GRPSO_10E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "surgery",
+      "drug_id": "CZP",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "En particulier, discuter une interruption pour arthroplastie totale de hanche ou genou.",
+      "source_ids": [
+        "GRPSO_10E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "surgery",
+      "drug_id": "ETA",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "En particulier, discuter une interruption pour arthroplastie totale de hanche ou genou.",
+      "source_ids": [
+        "GRPSO_10E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "surgery",
+      "drug_id": "GUS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Poursuite parfois possible selon risque opératoire ; décision individualisée.",
+      "source_ids": [
+        "GRPSO_10E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "surgery",
+      "drug_id": "IFX",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "En particulier, discuter une interruption pour arthroplastie totale de hanche ou genou.",
+      "source_ids": [
+        "GRPSO_10E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "surgery",
+      "drug_id": "IXE",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Poursuite parfois possible selon risque opératoire ; décision individualisée.",
+      "source_ids": [
+        "GRPSO_10E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "surgery",
+      "drug_id": "RIS",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Poursuite parfois possible selon risque opératoire ; décision individualisée.",
+      "source_ids": [
+        "GRPSO_10E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "surgery",
+      "drug_id": "SEC",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Poursuite parfois possible selon risque opératoire ; décision individualisée.",
+      "source_ids": [
+        "GRPSO_10E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "surgery",
+      "drug_id": "TIL",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Poursuite parfois possible selon risque opératoire ; décision individualisée.",
+      "source_ids": [
+        "GRPSO_10E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    },
+    {
+      "criterion_id": "surgery",
+      "drug_id": "UST",
+      "status": "avis_requis",
+      "basis": "recommandation GrPSO 2025, à relire",
+      "justification": "Poursuite parfois possible selon risque opératoire ; décision individualisée.",
+      "source_ids": [
+        "GRPSO_10E"
+      ],
+      "validation": "a_relire",
+      "remboursement_france": "non_verifie"
+    }
+  ]
+}
